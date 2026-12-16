@@ -10,3 +10,6 @@ dupehammer-output-*/
 
 # IDE
 .vscode/
+
+# Test
+test
